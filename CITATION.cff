@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use BW-2EVRP-PRISM or its 465 verified 2E-CVRP certificates, please cite this work."
+title: "BW-2EVRP-PRISM: Exact Hall/Max-Flow Coupled 1st-Echelon Split-Delivery, Multi-Satellite Granular Routing, and Bitset64 Set-Partitioning Across 93 Official 2E-CVRP Benchmarks"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd, Birmingham, United Kingdom
+date-released: 2026-12-27
+license: MIT
+url: "https://bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-2EVRP-PRISM"

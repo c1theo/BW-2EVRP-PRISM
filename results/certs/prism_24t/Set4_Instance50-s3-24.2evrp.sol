@@ -1,0 +1,15 @@
+L1Route #1: 3(10568)
+L1Route #2: 1(9638)
+L2Route #1 [Sat 1]: 33 42 40 4 8 15 7 17 35 3 13 32 39
+L2Route #2 [Sat 1]: 5 23 46 18 27 44 19 48 11 24 34 21 30
+L2Route #3 [Sat 3]: 16 2 10 26 47 14 41 9 20
+L2Route #4 [Sat 3]: 28 38 12 45 37 1 43 50 22 25 36
+L2Route #5 [Sat 3]: 31 49 29 6
+Cost 1282.676991
+L1Cost 545.819900
+L2Cost 736.857091
+HandlingCost 0.000000
+L1Routes 2
+L2Routes 5
+Mode prism
+Seed 42
